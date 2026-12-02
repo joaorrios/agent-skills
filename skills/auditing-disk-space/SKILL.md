@@ -71,6 +71,40 @@ frequent first:
 | App logs | Nothing rotates them. |
 | `~/Library/Caches` | Live state of running apps, not a cause. |
 
+### Inventory every worktree
+
+Worktrees go in every report, large or not. Find them in each place agents and
+git create them:
+
+- Claude: `<repo>/.claude/worktrees/*`.
+- Codex: `~/.codex/worktrees`.
+- Paseo: `~/.paseo/worktrees`.
+- Plain git: `git -C <repo> worktree list` for every repository under the
+  user's code folders (such as `~/Documents/GitHub`, `~/dev`). This also finds
+  worktrees elsewhere, such as in `/private/tmp`.
+
+List each worktree once, even when several sources find it. For each, record:
+
+1. Path, owning repository, and branch (or detached HEAD).
+2. Size. In pnpm projects `node_modules` are APFS clones and free almost
+   nothing (step 4).
+3. Uncommitted changes: `git -C <wt> status --porcelain | wc -l`.
+4. Unpushed commits: `git -C <wt> log --oneline @{u}..` when the branch has an
+   upstream; otherwise `git -C <wt> log --oneline HEAD --not --remotes`, and
+   say the branch was never pushed.
+5. Whether the branch is merged into the default branch
+   (`git -C <repo> branch --merged <default>`). Say when you cannot tell, as
+   after a squash merge.
+6. Whether a process uses it (step 5).
+7. Date of the last commit and of the newest file change.
+
+For each worktree with uncommitted changes or unpushed commits, write two or
+three sentences on what the work is about and what removal would lose, so the
+user can decide. Base them on the branch name, the unpushed commit messages,
+`git -C <wt> diff --stat`, and the changed files where needed. Such a worktree
+is never a zero-consequence candidate. Remove approved ones with
+`git worktree remove` (step 7).
+
 ## 4. Measure what removal would free
 
 Separate `du` runs count shared files once per run. A single run counts each
@@ -142,6 +176,9 @@ osascript -e 'tell application "System Events" to get name of every application 
 ```
 
 ## 6. Report and stop
+
+Give the worktree inventory from step 3 its own heading. Removable worktrees
+also appear in the numbered candidate list.
 
 Group the candidates: zero-consequence items first, then the ones that cost
 time or data. Rank by size within each group. Number them with one sequence
