@@ -1,6 +1,6 @@
 ---
 name: dev-handoff
-description: Design handoff to developers, by any route: a Figma design into an HTML handoff page, a running build or prototype captured into annotated Figma, or both. Use when a design or prototype is ready for developers; start here before design:design-handoff, which this skill offers as a complement.
+description: Design handoff to developers by any route, whether a Figma design into an HTML handoff page, a running build or prototype captured into annotated Figma, or both. Use when a design or prototype is ready for developers.
 license: MIT
 compatibility: Figma MCP server to read Figma and capture screens into it; a place to publish an HTML page the team can open.
 ---
@@ -38,7 +38,7 @@ This step is complete when the route is named with its reason.
 
 Ask, in one round, only what the baseline, the design system, and the decisions leave unanswered. Whatever stays unanswered becomes a draft with what it needs; the handoff states only what a source says.
 
-In the same round, offer the `design:design-handoff` checklist of states, edge cases, and accessibility as a complement. When the user takes it, run it on the same baseline and sort its output by the same rule: what a source answers becomes spec, the rest goes to the drafts table. When that skill is not installed, say so and continue.
+In the same round, offer a checklist pass over the baseline as a complement: every state (empty, loading, error, success, disabled), every edge case (long text, missing data, extreme values, slow network), and accessibility (contrast, focus order, keyboard reach, screen-reader labels, touch target size). When the user takes it, run it on the same baseline and sort what it finds by the same rule: what a source answers becomes spec, the rest goes to the drafts table.
 
 This step is complete when every question has an answer or a row in the drafts table.
 

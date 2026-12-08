@@ -100,7 +100,7 @@ The two technical-review skills dispatch a fresh isolated reviewer using their b
 
 `project-coordinator` is invoked by the user only. It runs in Claude Code or Codex inside a git repository, and its reload hook needs a POSIX shell. Workers that outlive the coordinator's session need a runtime such as Paseo. In Cursor, Cursor Projects covers the same need.
 
-`dev-handoff` reads and writes Figma through the Figma MCP server and needs a place to publish an HTML page the team can open. When the `design:design-handoff` skill is installed, it offers that checklist as a complement.
+`dev-handoff` reads and writes Figma through the Figma MCP server and needs a place to publish an HTML page the team can open. It also offers a checklist pass over states, edge cases, and accessibility as a complement.
 
 `leaving-pr-comments` needs an authenticated GitHub CLI (`gh`). It is adapted from `leaving-pr-comments` in [t3dotgg/tstack](https://github.com/t3dotgg/tstack) at commit `1085050`, MIT © Theo Browne; its folder carries that license.
 
