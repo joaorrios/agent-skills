@@ -7,6 +7,7 @@ Portable skills for coding agents.
 - **approach-review** — challenges a proposed technical approach before implementation.
 - **auditing-disk-space**: finds where disk space went on a Mac with measured evidence, then removes only the paths the user explicitly authorizes.
 - **babysit-pr** — monitors a pull request through CI and review bots, fixing real findings until it is ready to merge.
+- **broaden-layout-range** — explores structurally distinct directions for a screen or flow and renders them on one board to pick from, before polishing any one.
 - **claude-instance-topology** — maps and safely changes how Claude Desktop and CLI instances on macOS share accounts, configuration, and history, including switching between accounts.
 - **codex-image** — creates and edits images through the official Codex plugin, on request or autonomously as part of ongoing work, with Claude-owned art direction, acceptance, and integration.
 - **council** — brings in delegates from different model providers to review or give feedback, scoring each review round until they are satisfied.
@@ -45,6 +46,8 @@ skills/
     SKILL.md
     LICENSE
     scripts/
+  broaden-layout-range/
+    SKILL.md
   claude-instance-topology/
     SKILL.md
     references/
@@ -102,6 +105,8 @@ The two technical-review skills dispatch a fresh isolated reviewer using their b
 `leaving-pr-comments` needs an authenticated GitHub CLI (`gh`). It is adapted from `leaving-pr-comments` in [t3dotgg/tstack](https://github.com/t3dotgg/tstack) at commit `1085050`, MIT © Theo Browne; its folder carries that license.
 
 `council` triggers only when the user says "council". It works best with a way to start agents on other model providers, such as a multi-agent orchestrator or provider CLIs: it draws from up to three providers, with two delegates from Claude and one from each other provider, and two delegates from the same provider when only one is reachable. It is adapted from `council` in [t3dotgg/tstack](https://github.com/t3dotgg/tstack) at commit `1085050`, MIT © Theo Browne; its folder carries that license.
+
+`broaden-layout-range` publishes its board as an HTML page, publishing it where the environment allows (an artifact or similar) or saving it as a local file, or building it in Figma when the user asks. When a connector for searching real app screens is available, it uses it to ground ideas.
 
 `auditing-disk-space` targets macOS. It measures completely only when the app or terminal running the agent has Full Disk Access.
 
