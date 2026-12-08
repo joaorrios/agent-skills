@@ -106,7 +106,7 @@ The two technical-review skills dispatch a fresh isolated reviewer using their b
 
 `council` triggers only when the user says "council". It works best with a way to start agents on other model providers, such as a multi-agent orchestrator or provider CLIs: it draws from up to three providers, with two delegates from Claude and one from each other provider, and two delegates from the same provider when only one is reachable. It is adapted from `council` in [t3dotgg/tstack](https://github.com/t3dotgg/tstack) at commit `1085050`, MIT © Theo Browne; its folder carries that license.
 
-`broaden-layout-range` publishes its board as an HTML page, so it needs a place to publish one (an artifact or similar), or Figma when the user asks for it there. When a connector for searching real app screens is available, it uses it to ground ideas.
+`broaden-layout-range` publishes its board as an HTML page, publishing it where the environment allows (an artifact or similar) or saving it as a local file, or building it in Figma when the user asks. When a connector for searching real app screens is available, it uses it to ground ideas.
 
 `auditing-disk-space` targets macOS. It measures completely only when the app or terminal running the agent has Full Disk Access.
 
