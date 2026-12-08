@@ -37,7 +37,7 @@ Fill in what's missing with assumptions. Ask only when the answer would change t
 **Dedup pass.** A changed color, column count or padding is a **variant**, not a direction. Compare every pair of directions on 4 axes: interaction model, information hierarchy, spatial organization, step sequence. A direction counts only if it differs from every other on at least 2; merge or replace the rest. Done when every pair passes and the count still meets the range.
 
 ### 3. Render the board
-Build a single HTML page and publish it wherever the environment can publish a page (an artifact or similar). If nothing can publish, save the HTML file locally and give its path. If the user asked for Figma or Paper instead, build the same board there.
+Build a single HTML page and publish it wherever the environment can publish a page (an artifact or similar). If nothing can publish, save the HTML file locally and give its path. If the user asked for Figma or Paper instead, build the same board there when the environment can edit that tool; when it cannot, say so in one line and build the HTML board.
 
 - **Fidelity: high by default.** Use the product's real design system, tokens, fonts and components when they exist in the project or conversation, and realistic content. Go low-fi or grayscale when the user asks for it.
 - **Screens:** each direction is a real rendered screen at the target viewport, scaled to fit the board. A flow is a horizontal strip of its key steps, 3–5 screens at most.
