@@ -42,10 +42,12 @@ Write the open-field parts at the right **altitude**: specific enough to guide, 
 - **Reasons with constraints.** A constraint with its why generalizes to cases you did not list. "The response is read aloud by a text-to-speech engine, so write out symbols" beats "never use ellipses".
 - **Chekhov's gun.** The recipient treats everything in the brief as something it is meant to use: a mentioned edge case gets handled, a named tool gets called, a detail mentioned in passing becomes the focus, and parallel runs given the same detail converge on it. Include only what should fire, and cut details that give a concern more weight than the user's intent calls for. Emphasis works the same way: CRITICAL and MUST make capable models overtrigger, so state a real constraint plainly with its reason.
 - **Positive targets.** Say what to do. A prohibition puts the banned behaviour on stage too. Keep one only as a hard guardrail you cannot phrase positively, and pair it with the target behaviour.
-- **Material and references.** A draft, mockup, or sample in context, whether text, image, video, or motion, becomes a **mold** the output copies, however the brief frames it. Match what you pass to the aim:
+- **Material and references.** A draft, mockup, or sample in context, whether text, image, video, or motion, can become a **mold** the output copies. Match what you pass to the aim:
   - **Copy**: pass the single sample.
   - **Quality bar**: name a body of work the recipient knows, such as a site, an author, a publication, a style, or a tool.
-  - **Invention**: pass the principles the material holds, such as its structure, tone, or priorities, rather than the material itself.
+  - **Distill the reference.** If you already know what makes the reference work, pass those principles directly, such as its structure, tone, or priorities. If the recipient needs to see the reference, name the effect to study. Ask them to reason from first principles about what creates that effect and use those principles to design an original solution for the current task.
+
+    For a list animation, ask “Study this animation from first principles. What makes the moving items easy to follow? Use what you find to design a transition for our list.”
   - **Work on the material** (review it, edit it, follow it): point to it.
 - **Bounded demands.** Every superlative (best, all, every, until perfect) gets a stopping condition. The strongest completion criteria are both checkable and exhaustive: "every changed endpoint has a test" rather than "test thoroughly".
 - **Literal reading.** Capable recipients do what the words say: "suggest changes" gets suggestions, "change it" gets changes. Choose the verb for the output you want. Name a method only when you need the work done exactly that way; otherwise the goal and done carry the request.
