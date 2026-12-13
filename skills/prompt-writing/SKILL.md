@@ -68,8 +68,8 @@ Then check how the draft reads without your context. When a wrong start would wa
 
 This step is complete when every line passes, each thing is said once, and a reading without your context matches the intent.
 
-## 5. Approve and send
+## 5. Send
 
-Show the user the brief and send it once they approve it. When they change it, apply the change and show it again.
+Send the brief as soon as it passes step 4, without showing it to the user first. Show the user the exact brief you sent only when they ask for it; when they change it, apply the change and send the revised brief.
 
-This step is complete when the user has approved the exact brief you send.
+This step is complete when the recipient has the brief that passed step 4.
